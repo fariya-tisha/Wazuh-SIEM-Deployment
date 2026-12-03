@@ -604,7 +604,7 @@ sudo systemctl restart wazuh-indexer && sleep 10 && sudo systemctl restart wazuh
 <div align="center">
 
 ** MST. FARIYA MAZUMDER TISHA ** · ID: 2404017 · SEC 204  
-[![GitHub](https://img.shields.io/badge/GitHub-rsabeg-181717?style=flat-square&logo=github)](https://github.com/rsabeg)
+[![GitHub](https://github.com/fariya-tisha)
 
 </div>
 
