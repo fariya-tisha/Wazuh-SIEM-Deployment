@@ -17,8 +17,8 @@
 |---|---|
 | **Course** | Threat Modelling and Security Monitoring Sessional |
 | **Course Code** | SEC 204 |
-| **Student** | Ragib Shahriar Abeg |
-| **ID** | 2304017 |
+| **Student** | MST. FARIYA MAZUMDER TISHA |
+| **ID** | 2404017 |
 | **Submitted To** | Masud Rana (Lecturer) |
 
 </div>
@@ -203,7 +203,7 @@ The deployment provides a solid foundation for further NetGuard integration, whe
 
 <div align="center">
 
-**Ragib Shahriar Abeg** · ID: 2304017 · SEC 204
+**MST. FARIYA MAZUMDER TISHA** · ID: 2404017 · SEC 204
 
 
 <p>
