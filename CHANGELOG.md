@@ -71,8 +71,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 <div align="center">
 
-**Ragib Shahriar Abeg** · ID: 2304017 · SEC 203  
-[![GitHub](https://img.shields.io/badge/GitHub-ICE1945-181717?style=flat-square&logo=github)](https://github.com/ICE1945)
+**MST. FARIYA MAZUMDER TISHA** · ID: 2404017 · SEC 204
+
+[![GitHub](https://img.shields.io/badge/GitHub-fariya--tisha-181717?style=flat-square&logo=github)](https://github.com/fariya-tisha)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fariya_Tisha-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mst-fariya-mazumder-tisha-244ab93a6/)
 
 </div>
 
