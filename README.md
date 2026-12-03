@@ -209,9 +209,6 @@ The deployment provides a solid foundation for further NetGuard integration, whe
 <a href="https://www.linkedin.com/in/mst-fariya-mazumder-tisha-244ab93a6/">
 <img src="https://img.shields.io/badge/LinkedIn-Fariya_Tisha-9146FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" />
 </a>
-<a href="https://github.com/fariya-tisha">
-<img src="https://img.shields.io/badge/GitHub-fariya--tisha-9146FF?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" />
-</a>
 </p>
 
 </div>
