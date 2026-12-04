@@ -108,9 +108,7 @@ Walked through the full Ubuntu Server text-based installer — language, install
 
 Logged into the server directly from the VirtualBox console, then connected remotely using PuTTY over SSH.
 
-![First Login — Ubuntu Console](screenshots/13.png)
 ![PuTTY — Host Configuration (192.168.1.20 :22)](screenshots/22.png)
-![PuTTY — Successful SSH Session](screenshots/23.png)
 
 ---
 
@@ -118,8 +116,6 @@ Logged into the server directly from the VirtualBox console, then connected remo
 
 Installed Java (required dependency), downloaded the official Wazuh install script, and ran the all-in-one deployment which provisions the Manager, Indexer, and Dashboard in a single pass.
 
-![Installing Java JDK](screenshots/14.png)
-![Downloading wazuh-install.sh](screenshots/15.png)
 ![Wazuh Installation in Progress](screenshots/16.png)
 ![Installation Complete — Credentials Displayed](screenshots/17.png)
 
@@ -128,8 +124,6 @@ Installed Java (required dependency), downloaded the official Wazuh install scri
 ### 6 — Network Verification
 
 Confirmed the VM's IP address (`192.168.1.20`) using `ip a` to ensure it is reachable from the host browser.
-
-![IP Address Verification](screenshots/18.png)
 
 ---
 
