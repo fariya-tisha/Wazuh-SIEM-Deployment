@@ -116,7 +116,6 @@ Logged into the server directly from the VirtualBox console, then connected remo
 
 Installed Java (required dependency), downloaded the official Wazuh install script, and ran the all-in-one deployment which provisions the Manager, Indexer, and Dashboard in a single pass.
 
-![Wazuh Installation in Progress](screenshots/16.png)
 ![Installation Complete — Credentials Displayed](screenshots/17.png)
 
 ---
